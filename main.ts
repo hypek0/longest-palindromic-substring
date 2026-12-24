@@ -11,7 +11,7 @@ if (inputFiles.length !== 1) {
 
 const inputName = inputFiles[0];
 const input = await readFile(join(inputDirectory, inputName));
-const answers = [];
+const answers: string[] = [];
 const oddRadii = new Int32Array(5000);
 const evenRadii = new Int32Array(5000);
 
